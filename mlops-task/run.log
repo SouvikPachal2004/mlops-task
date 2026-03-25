@@ -1,0 +1,32 @@
+2026-03-25 11:37:08,341 [INFO] ============================================================
+2026-03-25 11:37:08,342 [INFO] Job started at 2026-03-25T06:07:08.342997Z
+2026-03-25 11:37:08,342 [INFO] Loading config from mlops-task/config.yaml
+2026-03-25 11:37:08,342 [INFO] Config loaded — seed=42, window=5, version=v1
+2026-03-25 11:37:08,343 [INFO] Random seed set to 42
+2026-03-25 11:37:08,343 [INFO] Loading dataset from mlops-task/data.csv
+2026-03-25 11:37:08,361 [INFO] Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-03-25 11:37:08,361 [INFO] Computing rolling mean on 'close' with window=5
+2026-03-25 11:37:08,366 [INFO] Rows with valid rolling mean (used for signal): 9996 / 10000
+2026-03-25 11:37:08,366 [INFO] Generating binary signal: 1 if close > rolling_mean, else 0
+2026-03-25 11:37:08,369 [INFO] rows_processed=10000
+2026-03-25 11:37:08,369 [INFO] signal_rate=0.499
+2026-03-25 11:37:08,370 [INFO] latency_ms=26
+2026-03-25 11:37:08,370 [INFO] Metrics written to mlops-task/metrics.json
+2026-03-25 11:37:08,370 [INFO] Job completed successfully at 2026-03-25T06:07:08.370850Z
+2026-03-25 11:37:08,372 [INFO] ============================================================
+2026-03-25 11:55:04,813 [INFO] ============================================================
+2026-03-25 11:55:04,813 [INFO] Job started at 2026-03-25T06:25:04.813836+00:00Z
+2026-03-25 11:55:04,813 [INFO] Loading config from mlops-task/config.yaml
+2026-03-25 11:55:04,813 [INFO] Config loaded — seed=42, window=5, version=v1
+2026-03-25 11:55:04,815 [INFO] Random seed set to 42
+2026-03-25 11:55:04,815 [INFO] Loading dataset from mlops-task/data.csv
+2026-03-25 11:55:04,834 [INFO] Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-03-25 11:55:04,834 [INFO] Computing rolling mean on 'close' with window=5
+2026-03-25 11:55:04,837 [INFO] Rows with valid rolling mean (used for signal): 9996 / 10000
+2026-03-25 11:55:04,837 [INFO] Generating binary signal: 1 if close > rolling_mean, else 0
+2026-03-25 11:55:04,840 [INFO] rows_processed=10000
+2026-03-25 11:55:04,840 [INFO] signal_rate=0.499
+2026-03-25 11:55:04,840 [INFO] latency_ms=26
+2026-03-25 11:55:04,840 [INFO] Metrics written to mlops-task/metrics.json
+2026-03-25 11:55:04,841 [INFO] Job completed successfully at 2026-03-25T06:25:04.841727+00:00Z
+2026-03-25 11:55:04,841 [INFO] ============================================================
